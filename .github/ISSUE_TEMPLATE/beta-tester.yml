@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for volunteering. Complete the [10-minute onboarding](https://github.com/marcatos/cuearr/blob/main/docs/onboarding.md) first, then fill this form. Do **not** attach copyrighted audio.
+        Thanks for volunteering. Complete the [first-album onboarding](https://github.com/marcatos/cuearr/blob/main/docs/onboarding.md) first, then fill this form. Do **not** attach copyrighted audio.
 
   - type: input
     id: version
@@ -54,7 +54,7 @@ body:
     attributes:
       label: Onboarding
       options:
-        - label: I completed docs/onboarding.md (synthetic fixture, job completed, tracks in out)
+        - label: I completed docs/onboarding.md (cuearr check, job completed, tracks in out)
           required: true
 
   - type: checkboxes
