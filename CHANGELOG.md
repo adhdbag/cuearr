@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+- **First album without cloning the repo (#56):** `docs/onboarding.md` is now a first-album guide for Unraid Community Applications and Compose users: install (with a paste-in `compose.yaml` that needs no checkout), a read-only `cuearr check` of your own album in a throwaway container, the first split, and what to do when it fails. The synthetic fixture stays as a fallback and can be fetched without a clone.
+- **Slimmer README:** the README keeps the pitch, the quick check, an install table and a docs index. The install paths moved to `docs/install.md`, `cuearr check` / `support-bundle` to `docs/cli.md`, the *arr wiring and Lidarr Connect path keys to `docs/lidarr-wiring.md`, and the feature details (multi-disc, bit-exact verification, sidecars, auth, configuration notes, signed webhooks) to `docs/how-it-works.md`, unchanged.
+
 ## [1.0.0] - 2026-12-21
 
 ### Fixed
