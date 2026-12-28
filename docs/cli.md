@@ -1,6 +1,6 @@
 # Command line
 
-Besides `cuearr serve`, the binary has read-only helpers for operators. In the container, prefix them with `docker exec cuearr` (the Unraid container is called `Cuearr`).
+Besides `cuearr serve`, the binary has read-only helpers for operators. In the container, prefix them with `docker exec cuearr` (the Unraid container is called `Cuearr`). There, give `support-bundle` an `--out` path under `/data`: the container's working directory is `/`, which the cuearr user cannot write, so a bare `docker exec cuearr cuearr support-bundle` fails with `permission denied`.
 
 ## Preflight a folder: `cuearr check`
 
